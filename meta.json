@@ -1,0 +1,17 @@
+{
+  "num": 33,
+  "title": "Wikipedia QA Bot",
+  "concept": "Information retrieval",
+  "summary": "Answer questions from a small local paragraph knowledge base.",
+  "kind": "qa",
+  "labels": [
+    "answer"
+  ],
+  "demo_map": {
+    "answer": "answer found"
+  },
+  "range": [
+    1,
+    9
+  ]
+}

@@ -1,0 +1,8 @@
+# Core packages for demo + live modes
+Pillow>=10.0.0
+numpy>=1.24.0
+opencv-python>=4.8.0
+sounddevice>=0.4.6
+SpeechRecognition>=3.10.0
+# Optional: improves SpeechRecognition microphone on some PCs
+# PyAudio>=0.2.13
